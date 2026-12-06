@@ -1,0 +1,20 @@
+{
+  "name": "zhinst_toolkit",
+  "package": "zhinst-toolkit",
+  "version": "1.0.0",
+  "title": "مكتبة zhinst_toolkit — مكتبة zhinst للغة APL للغة APL",
+  "description": "مكتبة zhinst للغة APL. كلمات عربية للغة APL تلف حزمة zhinst.",
+  "entry": "zhinst_toolkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zhinst-toolkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zhinst_toolkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zhinst_toolkit"
+}
