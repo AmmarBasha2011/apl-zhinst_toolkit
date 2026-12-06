@@ -24,7 +24,7 @@ pip install zhinst-toolkit
 
 ## الكلمات اللي بتضيفها
 
-**461 عنصراً عربياً** (الدوال: 403، الثوابت: 58).
+**447 عنصراً عربياً** (الدوال: 389، الثوابت: 58).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -224,20 +224,6 @@ pip install zhinst-toolkit
 | `زهينست_تولكيت_سيسيون_مودول_هاندلير_قا` | `zhinst.toolkit.session.ModuleHandler.qa` | دالة |
 | `زهينست_تولكيت_سيسيون_مودول_هاندلير_مدس` | `zhinst.toolkit.session.ModuleHandler.mds` | دالة |
 | `زهينست_تولكيت_سيسيون_مودول_هاندلير_يمبيدانك` | `zhinst.toolkit.session.ModuleHandler.impedance` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_نود` | `zhinst.toolkit.command_table.ParentNode` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_نود_هل_يمبتي` | `zhinst.toolkit.command_table.ParentNode.is_empty` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_ينتري` | `zhinst.toolkit.command_table.ParentEntry` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_ينتري_اس_قاموس` | `zhinst.toolkit.command_table.ParentEntry.as_dict` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_ينتري_امسح` | `zhinst.toolkit.command_table.ParentEntry.clear` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_بارينت_ينتري_معلومات` | `zhinst.toolkit.command_table.ParentEntry.info` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_قائمة_ينتري` | `zhinst.toolkit.command_table.ListEntry` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_قائمة_ينتري_اس_قائمة` | `zhinst.toolkit.command_table.ListEntry.as_list` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_كوماند_تابل` | `zhinst.toolkit.command_table.CommandTable` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_كوماند_تابل_اس_قاموس` | `zhinst.toolkit.command_table.CommandTable.as_dict` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_كوماند_تابل_امسح` | `zhinst.toolkit.command_table.CommandTable.clear` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_كوماند_تابل_حدّث` | `zhinst.toolkit.command_table.CommandTable.update` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_كوماند_تابل_هل_فاليد` | `zhinst.toolkit.command_table.CommandTable.is_valid` | دالة |
-| `زهينست_تولكيت_كوماند_تابل_هيدير_ينتري` | `zhinst.toolkit.command_table.HeaderEntry` | دالة |
 | `زهينست_تولكيت_نوديتري_كونيكتيون_قاموس_كونيكتيون_قاموس` | `zhinst.toolkit.nodetree.connection_dict.ConnectionDict` | دالة |
 | `زهينست_تولكيت_نوديتري_كونيكتيون_قاموس_كونيكتيون_قاموس_جلب` | `zhinst.toolkit.nodetree.connection_dict.ConnectionDict.get` | دالة |
 | `زهينست_تولكيت_نوديتري_كونيكتيون_قاموس_كونيكتيون_قاموس_جلب_داوبل` | `zhinst.toolkit.nodetree.connection_dict.ConnectionDict.getDouble` | دالة |
